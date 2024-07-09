@@ -15,7 +15,7 @@ https://drive.google.com/file/d/1A9bbhvTycwaQ0PoGpIKrmprKYmztvS6v/view?usp=drive
 https://drive.google.com/file/d/1DCP8HPA2Pe5AFR3tSKv1xqj6k8Ygogw_/view?usp=drivesdk.       - network topology
 
 ![]
- https://drive.google.com/file/d/1Pj5-FdLXbE4zw89QO__WUzDXejIvKAgr/view?usp=drivesdk- database schema
+https://drive.google.com/file/d/12nmyHfM2LyURj8gpx51I1ReMTalHYbvT/view?usp=drivesdk.       - database schema
 
 
 
