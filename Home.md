@@ -10,7 +10,7 @@ https://drive.google.com/file/d/1A9bbhvTycwaQ0PoGpIKrmprKYmztvS6v/view?usp=drive
 ![]
  https://drive.google.com/file/d/1pjI9c4-bpz-wZjNOiAyzJJiz22SFZHJd/view?usp=drivesdk - sequence diagram
 
-https://drive.google.com/file/d/1Cz9stzE5ymk8KSikBiE5piyWNkTJLll7/view?usp=drivesdk.      - class diagram
+  https://drive.google.com/file/d/1RO0h9T0kSjNvmheqPevP5E_3HGVwo36x/view?usp=drivesdk    - class diagram
 
 https://drive.google.com/file/d/1DCP8HPA2Pe5AFR3tSKv1xqj6k8Ygogw_/view?usp=drivesdk.       - network topology
 
